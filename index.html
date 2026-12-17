@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav" id="top">
+    <a href="#top" class="brand" data-bind="brand"></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#professional">Professional</a>
+      <a href="#personal">Personal</a>
+      <a href="#thinking">Thinking</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero wrap">
+      <div class="hero-text">
+        <p class="eyebrow" data-bind="tagline"></p>
+        <h1 data-bind="headline"></h1>
+        <p class="lede" data-bind="intro"></p>
+        <div class="cta">
+          <a class="btn primary" href="#professional">See my work</a>
+          <a class="btn" id="resume-link" download>Download résumé</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img id="photo" alt="" />
+        <span class="photo-fallback" id="initials"></span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="wrap section">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <div class="about-text" id="about-text"></div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL -->
+    <section id="professional" class="wrap section">
+      <div class="section-head">
+        <span class="num">01</span>
+        <div>
+          <h2 class="section-title">Professional</h2>
+          <p class="section-sub">Work where data turned into decisions — and results.</p>
+        </div>
+      </div>
+      <div class="cards" id="professional-cards"></div>
+    </section>
+
+    <!-- PERSONAL -->
+    <section id="personal" class="wrap section">
+      <div class="section-head">
+        <span class="num">02</span>
+        <div>
+          <h2 class="section-title">Personal</h2>
+          <p class="section-sub">Side projects, research, and analytics experiments.</p>
+        </div>
+      </div>
+      <div class="cards" id="personal-cards"></div>
+    </section>
+
+    <!-- THINKING -->
+    <section id="thinking" class="wrap section">
+      <div class="section-head">
+        <span class="num">03</span>
+        <div>
+          <h2 class="section-title">How I Think</h2>
+          <p class="section-sub">Judgment over output — how I approach a problem.</p>
+        </div>
+      </div>
+      <div class="thinking" id="thinking-blocks"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="wrap section contact">
+      <h2>Let's talk data</h2>
+      <p>Always up for a sharp conversation about turning data into decisions.</p>
+      <a class="email" id="email-link"></a>
+      <div class="socials" id="socials"></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer" id="footer"></footer>
+
+  <!-- CASE STUDY MODAL -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </article>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
