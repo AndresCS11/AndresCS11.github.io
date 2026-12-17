@@ -9,7 +9,7 @@ window.CONTENT = {
   name: "Andrés Castro Siller",
   role: "Business & Data Analyst",
   tagline: "Business Analyst · Data, Operations & AI",
-  headline: "I turn messy operational data into decisions — and automate the work in between.",
+  headline: "I turn messy operational data into decisions, and automate the work in between.",
   intro:
     "Business Analyst with 7+ years working with data across food delivery, operations, and applied research. I pair SQL, Python, and BI with hands-on LLM tooling to build dashboards, automations, and AI tools that help teams move faster with confidence.",
   photo: "images/profile.jpg", // add your photo here; initials show until you do
