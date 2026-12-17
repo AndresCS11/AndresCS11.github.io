@@ -17,9 +17,9 @@ window.CONTENT = {
 
   // ---------- About ----------
   about: [
-    "I'm a **Business Analyst at DiDi** in Mexico City, working in Finance Marketing Operations for the food delivery business. I partner with Ops, Data Science, and Data Warehouse teams to translate business questions into dashboards, executive reports, and KPIs that leadership — locally and at headquarters in China — actually uses.",
+    "I'm a **Business Analyst at DiDi** in Mexico City, working in Finance Marketing Operations for the food delivery business. I partner with Ops, Data Science, and Data Warehouse teams to translate business questions into dashboards, executive reports, and KPIs that leadership, locally and at headquarters in China, actually uses.",
     "My path is unusual, and it's my edge: a **Master's in Data Science** and a B.S. in Biology (biostatistics), years of designing field experiments for clients like the USDA and US Forest Service, then running operations for a 20-person business. I've been the person collecting the data, modeling it, and living with the decisions it drives.",
-    "My superpower is **finding the root cause behind a number** and building the system that keeps it from breaking again — whether that's a Power BI dashboard, a Python pipeline, or an LLM tool that does the reading for you.",
+    "My superpower is **finding the root cause behind a number** and building the system that keeps it from breaking again, whether that's a Power BI dashboard, a Python pipeline, or an LLM tool that does the reading for you.",
   ],
   stats: [
     { value: "DiDi", label: "Business Analyst, today" },
