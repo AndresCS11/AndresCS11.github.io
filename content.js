@@ -38,7 +38,7 @@ window.CONTENT = {
       hook: "An AI tool that reads the market news on Uber, Rappi and DiDi so the team doesn't have to — and cites every claim.",
       impact: "Daily cited briefs, multi-model",
       tags: ["Python", "OpenAI", "Claude", "Gemini", "LLMs", "Market Intelligence"],
-      link: "https://github.com/AndresCS11/mx-delivery-briefs",
+      link: "https://github.com/andrescastrosiller/mx-delivery-briefs",
       story: {
         context:
           "Mexico's delivery and ride-hailing market moves fast: pricing changes, promotions, and partner deals from Uber, Rappi and DiDi land in the news daily. Keeping track of it was manual reading spread across many sources.",
@@ -166,7 +166,7 @@ window.CONTENT = {
       hook: "A data warehouse in SQL Server, from raw sources to analytics-ready models.",
       impact: "ETL → model → analytics",
       tags: ["SQL Server", "T-SQL", "ETL", "Data Modeling"],
-      link: "https://github.com/AndresCS11/sql-data-warehouse-project",
+      link: "https://github.com/andrescastrosiller/sql-data-warehouse-project",
       story: {
         context: "A hands-on build of the full warehouse lifecycle, the same layer I depend on every day as an analyst.",
         approach: [
@@ -185,7 +185,7 @@ window.CONTENT = {
       hook: "A data-driven approach to stock market forecasting and sector performance analysis.",
       impact: "Capstone project",
       tags: ["Python", "Forecasting", "Jupyter", "Machine Learning"],
-      link: "https://github.com/AndresCS11/Capstone-Project-for-Stock-Prediction-Model",
+      link: "https://github.com/andrescastrosiller/Capstone-Project-for-Stock-Prediction-Model",
       story: {
         context: "Capstone for the Analytics for Business Decision Making graduate certificate (GPA 3.7).",
         approach: ["Built forecasting models for stock prices in Python.", "Analyzed performance across market sectors."],
@@ -219,7 +219,7 @@ window.CONTENT = {
       hook: "Smaller builds for practicing NLP and scraping: product-review sentiment, a price-drop tracker, and browser automation.",
       impact: "Python toolkit",
       tags: ["NLP", "BeautifulSoup", "Selenium", "Python"],
-      link: "https://github.com/AndresCS11",
+      link: "https://github.com/andrescastrosiller",
       story: {
         approach: [
           "**Flipkart Sentiment Analysis**: classifying product-review sentiment in Python.",
@@ -261,7 +261,7 @@ window.CONTENT = {
   // ---------- Contact ----------
   email: "acastrosiller@gmail.com",
   links: [
-    { label: "GitHub", url: "https://github.com/AndresCS11" },
+    { label: "GitHub", url: "https://github.com/andrescastrosiller" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/andrescastrosiller/" },
   ],
 };
