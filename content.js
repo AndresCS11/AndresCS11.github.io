@@ -236,12 +236,12 @@ window.CONTENT = {
   // DRAFTS based on your résumé. Rewrite them in your own voice.
   thinking: [
     {
-      label: "Root cause before solution",
-      title: "Why I didn't hire anyone to raise production 25%",
+      label: "Fix the data before the model",
+      title: "Why I automated quality control before building a single model",
       body: [
-        "When output at the family business stalled, the obvious fix was more people or more equipment. Both cost money, and neither answered why the team we already had wasn't producing more.",
-        "So I traced the workflow end to end, from materials and suppliers through manufacturing to delivery, and found capacity being lost to how resources were allocated, not to a lack of them. Moving people and materials to the real bottlenecks raised monthly production by **25%** without adding headcount.",
-        "The lesson I carry into every analysis: a metric is a symptom. Before building a dashboard to watch a number, find out what's actually moving it.",
+        "At the University of Oregon, our field experiments fed results to the USDA, the US Forest Service and Weyerhaeuser. The exciting part was the predictive modeling. But the data behind it was over **1 million** spatial and tabular data points, collected in the field and checked by hand.",
+        "Manual checks don't scale, and a model is only as trustworthy as its inputs. So before modeling anything, I built the foundation: SQL and QGIS databases, plus Python scripts that **automated processing and quality control** across every data point. Then came the models in R and the Power BI and Tableau dashboards for stakeholders.",
+        "The lesson I carry into every analysis: nobody acts on an insight they can't trust. The unglamorous work of making data reliable is what makes the dashboards and models worth looking at.",
       ],
     },
     {
