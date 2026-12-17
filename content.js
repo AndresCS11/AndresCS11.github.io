@@ -159,6 +159,35 @@ window.CONTENT = {
   // ---------- 02 Personal ----------
   personal: [
     {
+      category: "AI Agents · Deep Research",
+      meta: "Personal Project · Builder · GitHub · 2026",
+      title: "Deep Research Briefs",
+      image: "images/deep-research.jpg", // card + case-study picture (optional)
+      hook: "The next version of my competitor-intelligence tool: it reads the full articles, follows up the leads, and flags when sources disagree.",
+      impact: "Research in rounds · cited briefs",
+      tags: ["Python", "LLMs", "AI Agents", "Embeddings", "Web Scraping", "Gradio"],
+      link: "https://github.com/andrescastrosiller/deep_market_research",
+      story: {
+        context:
+          "My competitor briefs on Uber, DiDi and Rappi were built from headlines and the first lines of each page. That's often menus and cookie banners, not the story, and one company's figure could end up stated as fact.",
+        problem:
+          "A brief is only as good as what the model reads. I wanted it to research like an analyst: read the whole article, know who said what, chase the leads, and notice when two sources don't agree.",
+        approach: [
+          "A cheap, fast model **reads every article in full** and returns a claims ledger: each claim with who makes it, so the brief writes \"Rappi says…\" instead of turning a company's number into fact.",
+          "**Follow-up searches in rounds**, inspired by llm_osint: first from the headlines, then exact searches for the names and case numbers found in the articles, which surface primary sources the headlines miss.",
+          "With no model call, it separates **original reports from copies** (\"4 outlets, 1 original report\") and sends figures that disagree to an **Outstanding questions** section.",
+          "A free multilingual **embeddings** model groups reworded or translated headlines of the same story, and an **analyst agent** adds a 12-month view and a forecast.",
+          "Cut the Claude bill with a smaller digest, lower thinking effort and **prompt caching** in the analyst agent.",
+        ],
+        decision:
+          "Spend on reading, not writing: the research step runs on the cheapest model (well under a cent per run) and pages are cached, so the expensive model only does what it's best at.",
+        outcome:
+          "Briefs that cite primary sources, show where the evidence is thin, and can be checked line by line against exactly what the model was given. It runs from the terminal, a notebook or a web app.",
+        learned:
+          "Most of the quality came from better inputs and plain-Python checks, not a bigger model.",
+      },
+    },
+    {
       category: "Data Engineering · SQL",
       meta: "Personal Project · Builder · GitHub",
       title: "Modern SQL Data Warehouse",
