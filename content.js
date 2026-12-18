@@ -35,7 +35,7 @@ window.CONTENT = {
       meta: "DiDi · Business Analyst · 2026–present",
       title: "Competitor Intelligence Engine",
       image: "images/competitor-intel.jpg", // card + case-study picture (optional)
-      hook: "An AI tool that reads the market news on Uber, Rappi and DiDi so the team doesn't have to — and cites every claim.",
+      hook: "An AI tool that reads the market news on Uber, Rappi and DiDi so the team doesn't have to, and cites every claim.",
       impact: "Daily cited briefs, multi-model",
       tags: ["Python", "OpenAI", "Claude", "Gemini", "LLMs", "Market Intelligence"],
       link: "https://github.com/andrescastrosiller/mx-delivery-briefs",
@@ -54,7 +54,7 @@ window.CONTENT = {
         outcome:
           "Faster, more consistent tracking of competitor pricing, promotions and market moves, delivered as cited briefs instead of ad-hoc reading.",
         learned:
-          "Model choice is a product decision, not a technical one — the cheapest model that meets the quality bar wins.",
+          "Model choice is a product decision, not a technical one, and the cheapest model that meets the quality bar wins.",
       },
     },
     {
@@ -67,7 +67,7 @@ window.CONTENT = {
       tags: ["SQL", "Python", "Power BI", "KPI Design", "Stakeholder Management"],
       story: {
         context:
-          "In Finance Marketing Operations for food delivery, decisions depend on linking what happens operationally — partners, orders, promotions — to business KPIs across units.",
+          "In Finance Marketing Operations for food delivery, decisions depend on linking what happens operationally, like partners, orders and promotions, to business KPIs across units.",
         problem:
           "Business needs arrived as questions from many teams; the answers lived in large datasets that had to be extracted, modeled and explained, often on recurring cycles.",
         approach: [
@@ -77,7 +77,7 @@ window.CONTENT = {
           "Monitor KPIs and partner performance in Power BI, diagnosing anomalies and escalating to stakeholders and headquarters in China.",
         ],
         decision:
-          "Documenting metric logic alongside the dashboards, so any number can be traced and defended — not just displayed.",
+          "Documenting metric logic alongside the dashboards, so any number can be traced and defended, not just displayed.",
         outcome:
           "Recurring reports run automatically, anomalies are caught and escalated sooner, and stakeholders share one definition of each KPI.",
       },
@@ -106,7 +106,7 @@ window.CONTENT = {
           "Managed daily operations, budgeting and client/supplier coordination, resolving issues in real time.",
         ],
         decision:
-          "Re-allocating existing resources instead of adding headcount or equipment — the constraint was the flow, not the capacity.",
+          "Re-allocating existing resources instead of adding headcount or equipment, because the constraint was the flow, not the capacity.",
         outcome:
           "Monthly production up **25%**, with clearer visibility into costs and improved overall cost-efficiency.",
       },
